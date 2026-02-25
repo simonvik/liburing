@@ -462,7 +462,7 @@ int main(void)
   return 0;
 }
 EOF
-if compile_prog "" "" "idtype_t"; then
+if compile_prog "-Wno-error=unused-variable" "" "idtype_t"; then
   has_idtype_t="yes"
 fi
 print_config "has_idtype_t" "$has_idtype_t"
